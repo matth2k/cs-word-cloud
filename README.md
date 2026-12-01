@@ -1,5 +1,5 @@
 # CS Word Cloud
-
+As seen on the popular Reddit thread: https://www.reddit.com/r/GlobalOffensive/comments/13fk0qw/what_are_cs_players_saying_heres_a_word_cloud_of/
 # Requirements
 
 * Python 3.x
